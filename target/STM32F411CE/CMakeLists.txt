@@ -1,0 +1,3 @@
+target_stm32f411xe(STM32F411CE)
+target_stm32f411xe(STM32F411CE_HEX)
+
